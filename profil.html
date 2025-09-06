@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan Link HTML</title>
+
+    <style>
+        /*CSS untuk bagian bawah angka 1, 2, 3, 4*/
+        .pagination {
+      display: flex;
+      gap: 10px;
+      font-family: Arial, sans-serif;
+    }
+    .pagination a {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: #ccc;
+      text-decoration: none;
+      color: black;
+      font-weight: bold;
+    }
+    .pagination a.active {
+      background: blue;
+      color: white;
+    }
+
+    /* tombol prev/next lonjong */
+    .pagination a.next {
+      border-radius: 20px;
+      padding: 0 15px;
+      width: auto;
+    }
+
+    /*CSS untuk gambar responsif*/
+        img {
+            width: 100%;     /* default: gambar penuh di layar HP */
+            height: auto;    /* tinggi otomatis sesuai proporsi */
+            display: block;  /* biar margin auto bisa jalan */
+        }
+        @media (min-width: 768px) {
+            img {
+                width: 750px;   /* atur lebar gambar di desktop */
+                margin: 0 auto; /* center */
+            }
+        }
+        nav {
+            background: #f2f2f2;
+            padding: 10px;
+            margin-bottom: 20px;
+        }
+        nav a {
+            margin-right: 10px;
+            text-decoration: none;
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+  <nav>
+    <a href="profil.html"> Profil</a> |
+    <a href="menu.html">Menu</a> |
+    <a href="galeri.html">Galeri</a> |
+    <a href="kontak.html">Kontak</a>
+  </nav>
+
+  <!-- 6. Link JavaScript -->
+    <p>
+        <a href="#" onclick="alert('Selamat belajar HTML Link!')">Klik untuk Alert</a> | 
+        <a href="#" onmouseover="alert('Kamu sudah di link yang dituju!')">Arahkan kursor ke sini</a>
+    </p>
+    <hr>
+  
+  <h1 style="text-align: center;"> PROFIL<br> 
+    SMK NEGERI 1 PURWOKERTO</h1>
+  <hr>
+  <br>
+  <br>
+  <!-- Bagian Profil -->
+    <section id="profil">
+        <img src="https://i.imgur.com/lEv2Z7h.jpeg" alt="SMK Negeri 1 Purwokerto">
+        <p style="text-align: justify; text-indent: 25px;">
+            SMK Negeri 1 Purwokerto adalah salah satu sekolah menengah kejuruan terkemuka di Kabupaten Banyumas yang berfokus pada pendidikan dan pelatihan di bidang kejuruan untuk mempersiapkan siswa menjadi tenaga kerja terampil dan siap berkontribusi di dunia industri. Dikenal dengan fasilitas pendidikan yang lengkap dan tenaga pengajar yang profesional, SMKN 1 Purwokerto menawarkan berbagai program keahlian.</p>
+        <p>SMK Negeri 1 Purwokerto memiliki visi sebagai pusat pendidikan dan pelatihan menuju bertaraf internasional. Dan memiliki misi:
+    <li>Menghasilkan tamatan yang berkepribadian unggul dan bertaqwa kepada Tuhan Yang Maha Esa.</li>
+    <li>Menyiapkan tenaga kerja yang handal dan profesional.</li>
+    <li>Menyiapkan tamatan menjadi wirausahawan mandiri dan tangguh.</li>
+  </ul>
+        </p>
+    </section>
+<br>
+
+<!--bagian bawah angka 1, 2, 3, 4-->
+Klik untuk menuju ke halaman:
+<hr>
+  <div class="pagination">
+    <a href="profil.html" target="_blank" class="active">1</a>
+    <a href="menu.html" target="_blank">2</a>
+    <a href="galeri.html" target="_blank">3</a>
+    <a href="kontak.html" target="_blank">4</a>
+  </div>
+</p>
+</body>
+</html>

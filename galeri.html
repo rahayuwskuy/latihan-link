@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan Link HTML</title>
+
+    <style>
+        /*CSS untuk bagian bawah angka 1, 2, 3, 4*/
+        .pagination {
+      display: flex;
+      gap: 10px;
+      font-family: Arial, sans-serif;
+    }
+    .pagination a {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: #ccc;
+      text-decoration: none;
+      color: black;
+      font-weight: bold;
+    }
+    .pagination a.active {
+      background: blue;
+      color: white;
+    }
+
+    /* tombol prev/next lonjong */
+    .pagination a.next {
+      border-radius: 20px;
+      padding: 0 15px;
+      width: auto;
+    }
+
+    /*CSS untuk gambar responsif*/
+        img {
+            width: 100%;     /* default: gambar penuh di layar HP */
+            height: auto;    /* tinggi otomatis sesuai proporsi */
+            display: block;  /* biar margin auto bisa jalan */
+        }
+        @media (min-width: 768px) {
+            img {
+                width: 750px;   /* atur lebar gambar di desktop */
+                margin: 0 auto; /* center */
+            }
+        }
+        nav {
+            background: #f2f2f2;
+            padding: 10px;
+            margin-bottom: 20px;
+        }
+        nav a {
+            margin-right: 10px;
+            text-decoration: none;
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+   <!-- 1. Link Internal -->
+    <nav>
+        <a href="#profil">Profil</a> |
+        <a href="#profil">Menu</a> |
+        <a href="#galeri">Galeri</a> |
+        <a href="#kontak">Kontak</a>
+    </nav>
+    
+    <!-- Bagian Galeri -->
+    <section id="galeri">
+        <h2 style="text-align: center;">GALERI<br> 
+          SMK NEGERI 1 PURWOKERTO</h2>
+          <hr>
+          <br>
+
+        <nav style="border:1px solid">
+        <img src="https://i.imgur.com/e0OpxR1.png" alt="Gedung SMK Negeri 1 Purwokerto">
+        <p style="text-align: justify; text-indent: 25px;">
+            Alamat sekolah kami berada di <a href="https://maps.app.goo.gl/GhbojtEj67jZmWRZ7" 
+       target="_blank">Jl. DR. Soeparno No.29, Purwokerto Timur, Banyumas, Jawa Tengah 53123</a>. Sekolah kami memiliki lingkungan belajar yang tertata dengan baik serta dilengkapi sarana dan prasarana yang mendukung. Dengan fasilitas tersebut, sekolah berkomitmen untuk menciptakan suasana belajar yang harmonis sekaligus membentuk generasi berilmu, dan berkarakter.
+        </p>
+        </nav>
+
+        <nav style="border:1px solid">
+        <img src="https://i.imgur.com/43v3stI.jpeg" alt="Masjid Sabilul Jannah">
+        <p style="text-align: justify; text-indent: 25px;">
+            SMK Negeri 1 Purwokerto mempunyai sebuah masjid yang bernama Sabilul Jannah. Masjid ini memiliki dua lantai yang tidak hanya dipakai untuk beribadah saja, namun sering juga menjadi tempat sosialisasi dan berbagai kegiatan bersama warga sekolah. Masjid ini menjadi salah satu fasilitas yang mendukung terciptanya suasana sekolah yang aktif dan penuh kebersamaan.
+        </p>
+      </nav>
+    </section>
+
+    <!--bagian bawah angka 1, 2, 3, 4-->
+    Klik untuk menuju ke halaman:
+    <hr>
+      <div class="pagination">
+    <a href="profil.html" target="_blank">1</a>
+    <a href="menu.html" target="_blank">2</a>
+    <a href="galeri.html" target="_blank" class="active">3</a>
+    <a href="kontak.html" target="_blank">4</a>
+  </div>
+</body>
+</html>

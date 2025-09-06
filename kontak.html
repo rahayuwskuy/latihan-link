@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan Link HTML</title>
+
+    <style>
+        /*CSS untuk bagian bawah angka 1, 2, 3, 4*/
+        .pagination {
+      display: flex;
+      gap: 10px;
+      font-family: Arial, sans-serif;
+    }
+    .pagination a {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: #ccc;
+      text-decoration: none;
+      color: black;
+      font-weight: bold;
+    }
+    .pagination a.active {
+      background: blue;
+      color: white;
+    }
+
+    /* tombol prev/next lonjong */
+    .pagination a.next {
+      border-radius: 20px;
+      padding: 0 15px;
+      width: auto;
+    }
+
+    /*CSS untuk gambar responsif*/
+        img {
+            width: 100%;     /* default: gambar penuh di layar HP */
+            height: auto;    /* tinggi otomatis sesuai proporsi */
+            display: block;  /* biar margin auto bisa jalan */
+        }
+        @media (min-width: 768px) {
+            img {
+                width: 750px;   /* atur lebar gambar di desktop */
+                margin: 0 auto; /* center */
+            }
+        }
+        nav {
+            background: #f2f2f2;
+            padding: 10px;
+            margin-bottom: 20px;
+        }
+        nav a {
+            margin-right: 10px;
+            text-decoration: none;
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+      <a href="profil.html"> Profil</a> |
+      <a href="menu.html">Menu</a> |
+      <a href="galeri.html">Galeri</a> |
+      <a href="kontak.html">Kontak</a>
+    </nav>
+
+    <!-- Bagian Kontak -->
+    <section id="kontak">
+        <h2 style="text-align:center;">KONTAK<br> 
+            SMK NEGERI 1 PURWOKERTO</h2>
+            <hr>
+            <br>
+        <p style="text-align: justify; text-indent: 25px;">
+            Untuk informasi lebih lanjut mengenai SMK Negeri 1 Purwokerto, silakan hubungi kami melalui nomor telepon atau email berikut:
+        </p>
+
+        <nav style="border:1px solid">
+        <p>
+           Email:
+           <a href="mailto:info@smkn1purwokerto.sch.id?subject=Belajar Link HTML">admin@smkn1purwokerto.sch.id</a>
+        </p>
+        <p>
+            Telepon:
+            <a href="tel:(0281) 637132">(0281) 637132</a>
+        </p>
+
+        <!--Java Script-->
+        <a href="#" onmouseover="alert('Apabila Anda memiliki pertanyaan, saran, atau membutuhkan informasi lebih lanjut mengenai program pendidikan, kegiatan sekolah, maupun layanan yang tersedia di SMK Negeri 1 Purwokerto, Anda dapat menghubungi kami melalui nomor telepon, atau email resmi kami yang telah tercantum ya 😊😄😄😊')">Arahkan kursor ke sini</a>
+    <br>
+    <br>
+    <br>
+    <p> Anda juga dapat mencari informasi lainnya di Google. Yuk, 
+        <a href="https://www.google.com" target="_blank">
+          kunjungi Google</a>
+    </p>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+        </nav>
+    </section>
+    
+    <!--bagian bawah angka 1, 2, 3, 4-->
+    Klik untuk menuju ke halaman:
+    <hr>
+     <div class="pagination">
+    <a href="profil.html" target="_blank">1</a>
+    <a href="menu.html" target="_blank">2</a>
+    <a href="galeri.html" target="_blank">3</a>
+    <a href="kontak.html" target="_blank" class="active">4</a>
+  </div>
+
+  <!--Java Srcipt-->
+<script>
+  alert('Halo! Selamat datang di halaman trakhir 🥳🥳🥳');
+</script>
+</body>
+</html>

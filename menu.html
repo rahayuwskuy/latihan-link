@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan Link HTML</title>
+
+    <style>
+        /*CSS untuk bagian bawah angka 1, 2, 3, 4*/
+        .pagination {
+      display: flex;
+      gap: 10px;
+      font-family: Arial, sans-serif;
+    }
+    .pagination a {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: #ccc;
+      text-decoration: none;
+      color: black;
+      font-weight: bold;
+    }
+    .pagination a.active {
+      background: blue;
+      color: white;
+    }
+
+    /* tombol prev/next lonjong */
+    .pagination a.next {
+      border-radius: 20px;
+      padding: 0 15px;
+      width: auto;
+    }
+
+    /*CSS untuk gambar responsif*/
+        img {
+            width: 100%;     /* default: gambar penuh di layar HP */
+            height: auto;    /* tinggi otomatis sesuai proporsi */
+            display: block;  /* biar margin auto bisa jalan */
+        }
+        @media (min-width: 768px) {
+            img {
+                width: 750px;   /* atur lebar gambar di desktop */
+                margin: 0 auto; /* center */
+            }
+        }
+        nav {
+            background: #f2f2f2;
+            padding: 10px;
+            margin-bottom: 20px;
+        }
+        nav a {
+            margin-right: 10px;
+            text-decoration: none;
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+  <nav>
+    <a href="profil.html"> Profil</a> |
+    <a href="menu.html">Menu</a> |
+    <a href="galeri.html">Galeri</a> |
+    <a href="kontak.html">Kontak</a>
+  </nav>
+
+  <!-- Bagian Menu -->
+    <section id="menu">
+        <h2 style="text-align: center;">MENU</h2>
+        <hr>
+        <br>
+  
+    <!-- 3. Link Frame di Satu Halaman -->
+    <div style="display:flex; border:1px solid #ccc; height:400px;">
+        <div style="width:150px; background:#f2f2f2; padding:20px;">
+            <a href="#iframe-jurusan" onclick="document.getElementById('isi-frame').srcdoc=document.getElementById('iframe-jurusan').innerHTML;">JURUSAN</a><br>
+            <a href="#iframe-ekskul" onclick="document.getElementById('isi-frame').srcdoc=document.getElementById('iframe-ekskul').innerHTML;">EKSKUL</a><br>
+            <a href="#iframe-medsos" onclick="document.getElementById('isi-frame').srcdoc=document.getElementById('iframe-sosmed').innerHTML;">MEDSOS</a>
+        </div>
+        <div style="flex:1; background-color: #e4e3e3;">
+            <iframe id="isi-frame" width="100%" height="100%" style="border:none;"></iframe>
+        </div>
+    </div>
+    </section>
+
+    <!-- Konten tersembunyi untuk iframe -->
+    <div style="display:none;">
+        <div id="iframe-jurusan">
+            <h2 style="text-align: center; background-color: rgb(238, 238, 238); padding: 20px;">Selamat Datang di SMK Negeri 1 Purwokerto</h2>
+            <p style="text-align: justify; text-indent: 25px;">
+                SMK Negeri 1 Purwokerto adalah sekolah kejuruan yang memiliki berbagai jurusan keahlian seperti Teknik Jaringan Komputer Dan Telekomunikasi (TJKT), Pengembangan Perangkat Lunak dan Gim (PPLG), Desain Komunikasi Visual (DKV), Teknologi Farmasi (TF), Pemasaran (PM), Manajemen Perkantoran dan Layanan Bisnis (MPLB), dan Akuntansi Keuangan dan Lembaga (AKL).
+            </p>
+        </div>
+        <div id="iframe-ekskul">
+            <h2 style="text-align: center; background-color: rgb(238, 238, 238); padding: 20px;">Ekstrakurikuler SMK Negeri 1 Purwokerto</h2>
+            <p style="text-align: justify; text-indent: 25px;">
+                SMK Negeri 1 Purwokerto memiliki beberapa ekstrakurikuler yaitu, PMR Wira (Palang Merah Remaja), OSIS (Organisasi Siswa Intra Sekolah), MPK (Majelis Perwakilan Kelas), PIKR (Pusat Informasi dan Konseling Remaja), KAPA (Kader Anti Narkoba), PKS (Pusat Kegiatan Siswa), Pramuka, Paskibra, Mata Lensa, Bahasa Jepang, Bahasa Inggris, Bahasa Mandarin, Teater, Musik, Seni Kriya, Futsal, Bola Voli, Basket, Panahan, Merpati Putih, PPA Yoga Rimba (Pelajar Pencinta Alam Yoga Rimba), Rohani Islam, Rohani Kristen.
+            </p>
+        </div>
+        <div id="iframe-sosmed">
+            <h2 style="text-align: center; background-color: rgb(238, 238, 238); padding: 20px;">Medsos SMK Negeri 1 Purwokerto</h2>
+            <p>
+               Instagram: <a href="https://www.instagram.com/smknegeri1purwokerto?igsh=eDM4anJjNDRwMzk5"
+               target="_blank">@smknegeri1purwokerto</a>
+               <br>
+               Youtube  :  <a href="http://www.youtube.com/@smkn1purwokerto442"
+               target="_blank">SMKN 1 Purwokerto</a>
+               <br>
+               Facebook : <a href="https://www.facebook.com/smknegeri1purwokerto"
+               taret="_blank">SMK NEGERI 1 PURWOKERTO</a>
+               <br>
+               Telegram : <a href="https://t.me/+TomjQMvP3F7kE8zY?fbclid=PAdGRjcAMnqZVleHRuA2FlbQIxMQABp30YKuuLQZDI2kurkxhuPRCOhoajY69r9vW5zqgAB4_5dHyM9i2kk1oszzme_aem_QlH3Qc7D1kRcO09FmcFK3w"
+               target="_blank">SMKN 1 PURWOKERTO</a>
+               <br>
+               Twitter/X: <a href="https://x.com/smkn1pwt"
+               target="_blank">SMKN 1 Purwokerto</a>
+               <br>
+            </p>
+        </div>
+    </div>
+
+    <!--Link Download File-->
+    <p>Brosur SMKN 1 Purwokerto:
+        <a href="brosur.pdf" download="SMKN1_Purwokerto_Brosur.pdf">Download Gambar PDF</a>
+    </p>   
+    <br>
+    
+    <!--bagian bawah angka 1, 2, 3, 4-->
+    Klik untuk menuju ke halaman:
+    <hr>
+ <div class="pagination">
+    <a href="profil.html" target="_blank">1</a>
+    <a href="menu.html" target="_blank" class="active">2</a>
+    <a href="galeri.html" target="_blank">3</a>
+    <a href="kontak.html" target="_blank">4</a>
+ </div>
+</body>
+</html>
